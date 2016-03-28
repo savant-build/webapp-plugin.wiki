@@ -2,9 +2,7 @@
 
 This plugin allows you to build a web application for your project. This conforms to the JEE specification for web applications. This plugin has a number of settings that control how it behaves. In most cases, the defaults will work fine though.
 
-**LATEST VERSION: 0.4.4**
-
-**NOTE:** _The 0.4.4 version of this plugin is only compatible with Savant version 0.4.0 or higher. If you are running Savant version 0.2.x, use a 0.2.x version of this plugin. If you are running Savant version 0.3.x, use a 0.3.x version of this plugin.
+**LATEST VERSION: 1.0.0**
 
 
 ## Loading the Plugin
@@ -12,7 +10,7 @@ This plugin allows you to build a web application for your project. This conform
 Here is how you load this plugin:
 
 ```groovy
-webapp = loadPlugin(id: "org.savantbuild.plugin:webapp:0.4.4")
+webapp = loadPlugin(id: "org.savantbuild.plugin:webapp:1.0.0")
 ```
 
 ## Layout
